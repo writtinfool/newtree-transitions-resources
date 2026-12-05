@@ -1,0 +1,88 @@
+/* Transitions Resources site: additions and overrides on top of global.css
+   (global.css is the shared Transitions stylesheet; keep it in sync). */
+
+/* Brand mark is an inline SVG on this site */
+.brand-mark { width: 42px; height: 42px; }
+
+/* Hero: navy-to-teal gradient, no photo (swap in Harold's own photo later) */
+.hero,
+.hero:where(*) {
+  background-image:
+    radial-gradient(900px 480px at 85% -10%, rgba(19, 96, 126, 0.55), transparent 60%),
+    linear-gradient(140deg, #1F4F70 0%, #0E2434 100%);
+  background-size: auto;
+}
+@media (max-width: 900px) {
+  .hero { background-image: linear-gradient(160deg, #1F4F70 0%, #0E2434 100%); }
+}
+.hero-inner > * { max-width: 760px; }
+.hero h1 { margin-bottom: 0.5em; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.hero a.btn-primary { background: #fff; color: var(--green-900); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); text-shadow: none; }
+.hero a.btn-primary:hover { background: var(--cream-100); color: var(--green-800); }
+.hero a.btn-secondary { background: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, 0.7); padding: calc(0.85em - 2px) 1.2em; text-shadow: none; }
+.hero a.btn-secondary:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+
+/* Plain bullet lists inside cards */
+.panel-body ul:not(.feature-list), .block > .container > ul:not(.feature-list):not(.contact-list) {
+  list-style: none; padding: 0; margin: 0 0 1.1em;
+}
+.panel-body ul:not(.feature-list) li, .block > .container > ul:not(.feature-list):not(.contact-list) li {
+  position: relative; padding: 6px 0 6px 30px; line-height: 1.55;
+}
+.panel-body ul:not(.feature-list) li::before, .block > .container > ul:not(.feature-list):not(.contact-list) li::before {
+  content: ''; position: absolute; left: 0; top: 0.75em; width: 18px; height: 18px; border-radius: 6px;
+  background: var(--sage-200) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2313607E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7'/%3E%3C/svg%3E") center / 11px no-repeat;
+}
+.block > .container > ul:not(.feature-list):not(.contact-list) { columns: 2 320px; column-gap: 40px; }
+.block > .container > ul li { break-inside: avoid; }
+.panel-body p:last-child { margin-bottom: 0; }
+
+/* Short step cards side by side */
+.panels.compact { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.panels.compact .panel { grid-template-columns: 1fr; gap: 10px; padding: 26px 24px; }
+.panels.compact .panel-head h3 { font-size: 1.15rem; }
+
+/* Request form section */
+.form-section { background: linear-gradient(180deg, var(--cream-100), #fff); scroll-margin-top: 80px; }
+.form-card {
+  background: #fff; border: 1px solid var(--cream-200); border-radius: 20px;
+  padding: clamp(28px, 5vw, 56px); box-shadow: var(--shadow); max-width: 860px;
+}
+.form-card > p { color: var(--ink-soft); }
+.form-card .form-slot iframe { border-radius: 12px; background: #fff; }
+.form-fallback {
+  background: var(--sage-100); border-left: 4px solid var(--green-800); border-radius: 10px;
+  padding: 18px 20px; color: var(--ink) !important; font-size: 1.05rem;
+}
+.form-fallback a { font-weight: 650; }
+
+/* "Important information" section on the page */
+.disclosure { background: var(--cream-100); padding: 40px 0; }
+.disclosure h2 { font-size: 1.1rem; }
+.disclosure h2::before { display: none; }
+.disclosure .container > p { font-size: 0.92rem !important; color: var(--ink-soft) !important; max-width: 90ch !important; }
+
+/* Footer */
+@media (min-width: 761px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+.footer-contact a { overflow-wrap: anywhere; }
+.footer-address { margin-top: 12px; font-size: 0.9rem; opacity: 0.85; }
+.footer-disclosure { border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 18px; padding-bottom: 6px; }
+.footer-disclosure p { margin: 0; font-size: 0.82rem; line-height: 1.6; color: rgba(247, 241, 230, 0.75); max-width: 110ch; }
+.footer-disclosure strong { color: rgba(255, 255, 255, 0.9); }
+.panels.compact .panel { align-content: start; }
+.form-section { padding-top: clamp(32px, 4vw, 56px); }
+
+/* Images placed in page content */
+.page-figure { margin: 24px 0 8px; max-width: 560px; }
+.page-figure img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow-sm); background: #fff; }
+.page-figure figcaption { font-size: 0.85rem; color: var(--ink-soft); margin-top: 8px; }
+@media (min-width: 900px) {
+  .panels.compact.count-5, .panels.compact.count-6, .panels.compact.many { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Preview mode banner */
+.preview-banner { background: #8a5a00; color: #fff; text-align: center; font-size: 0.9rem; font-weight: 600; padding: 8px 16px; }
+
+/* Privacy link under each request form */
+.form-privacy { font-size: 0.85rem; color: var(--ink-soft); margin-top: 12px; }

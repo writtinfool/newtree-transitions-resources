@@ -1,0 +1,30 @@
+{
+  "name": "newtree-transitions-resources",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Newtree Transitions Resources site: one template, one page per market (Astro, Cloudflare Workers static assets)",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "node scripts/check-placeholders.mjs && astro build",
+    "build:preview": "astro build",
+    "preview": "astro preview",
+    "new-market": "node scripts/new-market.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/lexend": "^5.3.0",
+    "astro": "^7.4.5",
+    "hast-util-to-string": "^3.0.1",
+    "hastscript": "^9.0.3",
+    "rehype-raw": "^7.0.0",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0",
+    "yaml": "^2.9.1"
+  }
+}

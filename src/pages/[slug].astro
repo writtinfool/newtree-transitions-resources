@@ -1,0 +1,22 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import Base from '../layouts/Base.astro';
+import { renderPage } from '../lib/render';
+import { liveMarkets } from '../config/site';
+
+// Every src/content/pages/<slug>.md (except index) becomes /<slug>, and every
+// live market in src/config/markets.json becomes /<market slug>.
+export function getStaticPaths() {
+  const pages = fs.readdirSync(path.join(process.cwd(), 'src', 'content', 'pages'))
+    .filter((f) => f.endsWith('.md') && f !== 'index.md')
+    .map((f) => f.replace(/\.md$/, ''));
+  return [...pages, ...liveMarkets.map((m) => m.slug)].map((slug) => ({ params: { slug } }));
+}
+
+const page = await renderPage(Astro.params.slug as string);
+---
+
+<Base title={page.title} description={page.description} slug={page.slug}>
+  <Fragment set:html={page.html} />
+</Base>

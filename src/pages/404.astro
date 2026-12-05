@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { nav } from '../config/site';
+---
+
+<Base title="Page not found" description="The page you were looking for could not be found." slug="404">
+  <section class="block hero">
+    <div class="container hero-inner">
+      <h1>Page not found</h1>
+      <div class="hero-actions">
+        {nav.map((n, i) => <a class={`btn btn-hero ${i === 0 ? 'btn-primary' : 'btn-secondary'}`} href={n.href}>{n.label}</a>)}
+      </div>
+    </div>
+  </section>
+</Base>

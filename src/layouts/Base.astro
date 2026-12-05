@@ -1,0 +1,134 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/lexend';
+import '../styles/global.css';
+import '../styles/site.css';
+import { analyticsToken, site, nav, cta, disclosure, previewMode, liveMarkets } from '../config/site';
+
+interface Props {
+  title: string;
+  description: string;
+  slug: string;
+}
+const { title, description, slug } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).toString();
+const year = new Date().getFullYear();
+// Home and market pages end with the request form; other pages link to the home page's form.
+const hasForm = nav.some((n) => n.slug === slug);
+const ctaHref = hasForm ? '#request' : '/#request';
+const pageTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {previewMode && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1F4F70" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'ProfessionalService',
+      name: site.name,
+      legalName: site.legalName,
+      url: site.url,
+      email: site.email.label,
+      telephone: site.phone.href.replace('tel:', ''),
+      areaServed: liveMarkets.map((m) => ({ '@type': 'Place', name: `${m.name}, ${m.region}` })),
+      founder: { '@type': 'Person', name: 'Harold Ricker' },
+      sameAs: [site.mainSite.href],
+    })} />
+    {analyticsToken && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: analyticsToken })}></script>
+    )}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {previewMode && <div class="preview-banner" role="note">Preview: details are not final. Please don't share this address.</div>}
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label={`${site.name} — home`}>
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="20" fill="#13607E" />
+            <path d="M20 8c-5 4.5-8 9-8 13.2 0 3.8 3 6.3 6.7 6.7V33h2.6v-5.1c3.7-.4 6.7-2.9 6.7-6.7C28 17 25 12.5 20 8Z" fill="#fff" />
+            <path d="M20 14v14M20 20l-3.4-3M20 23.5l3.6-3.2" stroke="#13607E" stroke-width="1.6" stroke-linecap="round" fill="none" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">{site.shortName}</span>
+            {site.tagline && <span class="brand-sub">{site.tagline}</span>}
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <ul>
+            {nav.map((n) => (
+              <li><a href={n.href} aria-current={n.slug === slug ? 'page' : undefined}>{n.label}</a></li>
+            ))}
+            <li><a href={site.mainSite.href}>{site.mainSite.label}</a></li>
+          </ul>
+          <a class="btn btn-call" href={ctaHref}>{cta}</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class={`page page-${slug}`}>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-brand">{site.name}</p>
+          <p class="footer-region">{site.homeBase}</p>
+          <p class="footer-address">{site.legalName} · {site.mailingAddress}</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul>
+            {nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+            <li><a href={site.mainSite.href}>{site.mainSite.label}</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+          </ul>
+        </nav>
+        <ul class="footer-contact">
+          <li><a href={site.phone.href}>Call or text {site.phone.label}</a></li>
+          <li><a href={site.email.href}>{site.email.label}</a></li>
+        </ul>
+      </div>
+      <div class="container footer-disclosure">
+        <p><strong>Important information.</strong> {disclosure}</p>
+      </div>
+      <div class="container footer-base">
+        <p>© {year} {site.legalName}</p>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
+      const nav = document.getElementById('site-nav');
+      btn?.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        nav?.classList.toggle('open', !open);
+      });
+      nav?.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', () => {
+        btn?.setAttribute('aria-expanded', 'false'); nav.classList.remove('open');
+      }));
+    </script>
+  </body>
+</html>
