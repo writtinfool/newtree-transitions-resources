@@ -28,8 +28,12 @@ if (fs.existsSync(target)) {
   process.exit(1);
 }
 const reserved = fs.readdirSync('src/content/pages').map((f) => f.replace(/\.md$/, ''));
-if (reserved.includes(slug)) {
-  console.error(`"${slug}" is already used by a page in src/content/pages.`);
+// Addresses redirected to the senior site in public/_redirects are taken too.
+const redirected = fs.readFileSync('public/_redirects', 'utf8').split('\n')
+  .map((l) => l.trim().split(/\s+/)[0]).filter((p) => p && p.startsWith('/'))
+  .map((p) => p.replace(/^\/|\/$/g, ''));
+if (reserved.includes(slug) || redirected.includes(slug)) {
+  console.error(`"${slug}" is already used by a page or a redirect (src/content/pages, public/_redirects).`);
   process.exit(1);
 }
 

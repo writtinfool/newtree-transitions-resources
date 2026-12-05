@@ -118,5 +118,10 @@ Worker name in the dashboard (`newtree-transitions-resources`).
 Custom domain: `transitions.newtreecap.com`, under the Worker's **Settings →
 Domains & Routes**. That address currently points to the Senior Transition
 Services site, which is moving to `senior.newtreecap.com`; switch it over only
-after the senior site is live at its new address. Keep `url` in
+after the senior site is live at its new address.
+
+`public/_redirects` sends the senior site's old addresses here (`/about`,
+`/downsizing`, `/for-professionals`, `/placement`, `/real-estate`) to the same
+pages on `senior.newtreecap.com`, so old links and bookmarks keep working.
+Those names can't be used for markets; `npm run new-market` refuses them. Keep `url` in
 `src/config/site.ts` and `site` in `astro.config.mjs` in sync with the domain.
