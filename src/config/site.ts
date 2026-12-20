@@ -11,7 +11,7 @@ import marketList from './markets.json';
 // "Preview" banner on every page, and asks search engines not to index it.
 // Set to false to launch: the placeholder check then blocks publishing until
 // every placeholder on a live page is filled in.
-export const previewMode = true;
+export const previewMode = false;
 
 export const site = {
   // Public division name. The legal entity is Newtree Capital Resources LLC.
@@ -26,7 +26,7 @@ export const site = {
   phone: { label: '707-502-2191', href: 'tel:+17075022191' },
   email: { label: 'harold@newtree-capital.net', href: 'mailto:harold@newtree-capital.net' },
   homeBase: 'Eureka, California',
-  mailingAddress: '[Mailing address]',
+  mailingAddress: '3824 Jacobs Ave Spc 27, Eureka, CA 95501',
 };
 
 // Cloudflare Web Analytics (no cookies). Paste the token from the Cloudflare
@@ -54,13 +54,13 @@ export const cta = 'Explore private options';
 export const disclosure =
   'Newtree Transitions Resources is a division of Newtree Capital Resources LLC. We may buy a property ourselves, or assign the purchase contract to another buyer and be paid for that; your price and terms stay the same. Every offer is in writing, and nothing is final until you sign a purchase agreement. We do not provide legal, tax, or financial advice; please consult your own advisers before you sign.';
 
-// Zoho Forms embeds. In the markdown, `<!-- FORM: zoho-transitions-form -->`
+// Form embeds (now a Brevo form; the key name is historical). In the markdown, `<!-- FORM: zoho-transitions-form -->`
 // marks where a form goes. Paste the Zoho "iframe" embed URL (the src value)
 // here to switch it on. While empty, the page shows the `fallback` text,
 // followed by the contact email.
 export const zohoForms: Record<string, { src: string; height?: number; title: string; fallback: string }> = {
   'zoho-transitions-form': {
-    src: '', title: 'Private Options Request',
+    src: 'https://aca1afe8.sibforms.com/v2/serve/MUIFAIyh9s_XB0T3hPog1ULma9tLxpJrqfr3Z_ufUeo3Dnu2zGTc-_wBUdg_nSbysSFCw7te4n5JDuRTnsRfwKZI5-RbsVz2S3xnMsJtVYEq56CSKxRioiSwfFnHY2i9nAywucgDjVd21RYjDmT6zbTgY-GQ6Za15dhumdwiC4rgrhXsjsB89ojg0GdfL-VAfgUZg2TCvR7szG9J', height: 800, title: 'Private Options Request',
     fallback: 'Our online form is coming soon. In the meantime, call or text 707-502-2191, or email the property address and your ideal timing to',
   },
 };

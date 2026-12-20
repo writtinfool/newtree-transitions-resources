@@ -11,7 +11,7 @@ description: How Newtree Transitions Resources, a division of Newtree Capital Re
 
 # Privacy Policy
 
-Effective [EFFECTIVE DATE]
+Effective December 20, 2026
 
 This policy explains what information we collect through this site, why, and the choices you have. It covers this site only.
 
@@ -19,7 +19,7 @@ This policy explains what information we collect through this site, why, and the
 
 ## Who we are
 
-Newtree Transitions Resources is a division of Newtree Capital Resources LLC, [Mailing address]. Questions about this policy: [harold@newtree-capital.net](mailto:harold@newtree-capital.net).
+Newtree Transitions Resources is a division of Newtree Capital Resources LLC, 3824 Jacobs Ave Spc 27, Eureka, CA 95501. Questions about this policy: [harold@newtree-capital.net](mailto:harold@newtree-capital.net).
 
 ---
 
@@ -90,4 +90,4 @@ We may update this policy. The effective date at the top shows the latest versio
 
 ---
 
-Newtree Capital Resources LLC · [Mailing address]
+Newtree Capital Resources LLC · 3824 Jacobs Ave Spc 27, Eureka, CA 95501

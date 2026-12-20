@@ -6,12 +6,12 @@ NOTES (ignored by the build)
 -->
 ---
 title: "Newtree Transitions Resources | Discreet, Off-Market Luxury Transitions"
-description: "Private, off-market options for high-equity homeowners: sell as-is, on your timeline, with no commissions or fees to us, and help with every part of the move."
+description: "Private, off-market options for high-equity homeowners: sell as-is, on your timeline, with no commissions or fees to us, and whatever you leave behind is ours to handle."
 ---
 
 # Discreet, off-market luxury transitions
 
-### A full-suite problem-solving hub for high-equity homeowners: private buyers, an as-is sale, your timeline, and help with every part of the move.
+### A full-suite problem-solving hub for high-equity homeowners: private buyers, an as-is sale, your timeline, and whatever you leave behind is ours to handle.
 
 [Explore private options](#request) · [See our markets](#our-markets)
 

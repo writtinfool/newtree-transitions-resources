@@ -2,7 +2,7 @@
 
 Static [Astro](https://astro.build) site for **Newtree Transitions Resources**, a
 division of Newtree Capital Resources LLC: discreet, off-market luxury
-transitions with a full-service move, one page per market. Published on
+transitions with a painless sale, one page per market. Published on
 Cloudflare at `transitions.newtreecap.com`.
 
 Built from the same code and stylesheet as the Newtree Investor Resources and
