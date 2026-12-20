@@ -107,7 +107,11 @@ const pageTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
         </nav>
         <ul class="footer-contact">
           <li><a href={site.phone.href}>Call or text {site.phone.label}</a></li>
+          <li><a href={site.tollFree.href}>Toll free {site.tollFree.label}</a></li>
           <li><a href={site.email.href}>{site.email.label}</a></li>
+          <li><a href={site.booking.href}>Book a meeting</a></li>
+          <li><a href={site.contactPage.href}>More ways to reach us</a></li>
+          <li>Fax {site.fax}</li>
         </ul>
       </div>
       <div class="container footer-disclosure">

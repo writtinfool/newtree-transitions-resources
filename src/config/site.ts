@@ -25,6 +25,10 @@ export const site = {
   // Contact details from the Luxury Seller Script v2.
   phone: { label: '707-502-2191', href: 'tel:+17075022191' },
   email: { label: 'harold@newtree-capital.net', href: 'mailto:harold@newtree-capital.net' },
+  tollFree: { label: '(855) 496-1910', href: 'tel:+18554961910' },
+  fax: '(707) 230-6437',
+  booking: { href: 'https://www.newtree-capital.net/my-meeting-sheduler/' },
+  contactPage: { href: 'https://www.newtree-capital.net/contact/' },
   homeBase: 'Eureka, California',
   mailingAddress: '3824 Jacobs Ave Spc 27, Eureka, CA 95501',
 };
