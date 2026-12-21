@@ -322,6 +322,9 @@ function rehypeNewtreeLayout() {
             const text = zohoForms[k.properties.id]?.fallback ?? 'Our online request form is coming soon. In the meantime, email';
             return [h('p.form-fallback', [text + ' ', h('a', { href: site.email.href }, site.email.label), '.'])];
           });
+          const slot = kids.find(isSlot);
+          const alt = slot ? zohoForms[slot.properties.id]?.standalone : undefined;
+          if (alt) body.push(h('p.form-alt', ['Prefer a full page? ', h('a', { href: alt, target: '_blank', rel: 'noopener' }, 'Open the form on its own page'), '.']));
           body.push(h('p.form-privacy', ['See our ', h('a', { href: '/privacy' }, 'Privacy Policy'), '.']));
           return h('section', { className: cls, id: 'request' }, [h('div.container', [h('div.form-card', body)])]);
         }

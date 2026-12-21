@@ -62,8 +62,9 @@ export const disclosure =
 // marks where a form goes. Paste the Zoho "iframe" embed URL (the src value)
 // here to switch it on. While empty, the page shows the `fallback` text,
 // followed by the contact email.
-export const zohoForms: Record<string, { src: string; height?: number; title: string; fallback: string }> = {
+export const zohoForms: Record<string, { src: string; standalone?: string; height?: number; title: string; fallback: string }> = {
   'zoho-transitions-form': {
+    standalone: 'https://aca1afe8.sibforms.com/serve/MUIFAIyh9s_XB0T3hPog1ULma9tLxpJrqfr3Z_ufUeo3Dnu2zGTc-_wBUdg_nSbysSFCw7te4n5JDuRTnsRfwKZI5-RbsVz2S3xnMsJtVYEq56CSKxRioiSwfFnHY2i9nAywucgDjVd21RYjDmT6zbTgY-GQ6Za15dhumdwiC4rgrhXsjsB89ojg0GdfL-VAfgUZg2TCvR7szG9J',
     src: 'https://aca1afe8.sibforms.com/v2/serve/MUIFAIyh9s_XB0T3hPog1ULma9tLxpJrqfr3Z_ufUeo3Dnu2zGTc-_wBUdg_nSbysSFCw7te4n5JDuRTnsRfwKZI5-RbsVz2S3xnMsJtVYEq56CSKxRioiSwfFnHY2i9nAywucgDjVd21RYjDmT6zbTgY-GQ6Za15dhumdwiC4rgrhXsjsB89ojg0GdfL-VAfgUZg2TCvR7szG9J', height: 1150, title: 'Private Options Request',
     fallback: 'Our online form is coming soon. In the meantime, call or text 707-502-2191, or email the property address and your ideal timing to',
   },
