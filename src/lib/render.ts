@@ -325,7 +325,7 @@ function rehypeNewtreeLayout() {
           const slot = kids.find(isSlot);
           const alt = slot ? zohoForms[slot.properties.id]?.standalone : undefined;
           if (alt) body.push(h('p.form-alt', ['Prefer a full page? ', h('a', { href: alt, target: '_blank', rel: 'noopener' }, 'Open the form on its own page'), '.']));
-          body.push(h('p.form-privacy', ['See our ', h('a', { href: '/privacy' }, 'Privacy Policy'), '.']));
+          body.push(h('p.form-privacy', ['The checkbox above refers to our ', h('a', { href: '/privacy' }, 'Privacy Policy'), ' and ', h('a', { href: '/legal' }, 'Legal Notice'), '.']));
           return h('section', { className: cls, id: 'request' }, [h('div.container', [h('div.form-card', body)])]);
         }
 

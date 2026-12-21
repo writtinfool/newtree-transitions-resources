@@ -19,14 +19,14 @@ This policy explains what information we collect through this site, why, and the
 
 ## Who we are
 
-Newtree Transitions Resources is a division of Newtree Capital Resources LLC, 3824 Jacobs Ave Spc 27, Eureka, CA 95501. Questions about this policy: [harold@newtree-capital.net](mailto:harold@newtree-capital.net).
+Newtree Transitions Resources is a division of Newtree Capital Resources LLC, 3824 Jacobs Ave Spc 27, Eureka, CA 95501. Our [Legal Notice](/legal) explains what our materials are and are not. Questions about this policy: [harold@newtree-capital.net](mailto:harold@newtree-capital.net).
 
 ---
 
 ## What we collect
 
 ### What you give us
-When you submit a request form, we collect what you enter: name, email, phone (if you give one), property address or parcel number, and what you tell us about your plans and timing.
+When you request our video briefing and slides, we collect what you enter on the form: your email address, name, and the street address (with any unit number), city, state, and ZIP code. If you contact us by phone, text, or email, we also keep what you tell us, such as your phone number and your plans.
 
 ### What the site collects automatically
 Our hosting provider (Cloudflare) processes standard technical data such as IP address, browser type, and pages requested, to deliver the site and protect it from abuse. We also use Cloudflare Web Analytics to count visits and see which pages are read. It does not use cookies and does not track you across other sites. We do not run advertising trackers on this site.
@@ -36,21 +36,22 @@ Our hosting provider (Cloudflare) processes standard technical data such as IP a
 ## How we use it
 
 - To respond to your request and provide the service you asked about.
+- To email you the link to our video briefing and slides.
+- To send a short series of follow-up emails: four in all, the first right away and the others about 4, 7, and 9 days later. You agree to receive them when you check the box on the form, and you can unsubscribe from any email with one click.
 - To send confirmations and service messages related to your request.
-- To send newsletters or marketing email only if you checked the newsletter box or otherwise asked for them. You can unsubscribe from any message with one click.
 - To keep records we need for our business, taxes, and legal obligations.
 
 ---
 
 ## Text messages
 
-If you check the box on our request form to receive texts, we text you about that request only: confirmation that we received it, scheduling, and the options we prepare for you. Agreeing to texts is never required, and you can ask for email or phone updates instead. Message frequency depends on your request and is usually a few messages. Message and data rates may apply. Reply STOP at any time to opt out, or HELP for help. We do not share your mobile number or text consent with anyone for their marketing.
+We send text messages only to people who have given us their mobile number and agreed to receive texts. The briefing request form does not ask for a phone number, and submitting it does not sign you up for texts. If we want to text you, we will ask for your agreement first. Message frequency varies, and message and data rates may apply. Reply STOP at any time to opt out, or HELP for help. We do not share your mobile number or text consent with anyone for their marketing.
 
 ---
 
 ## Who we share it with
 
-We do not sell your information. We share it only with service providers who help us run the business and who may use it only for that purpose, for example our form, email, and customer-records software (Zoho), and our site host (Cloudflare). We may disclose information if the law requires it or to protect our legal rights.
+We do not sell your information. We share it only with service providers who help us run the business and who may use it only for that purpose, for example our form and email provider (Brevo), our customer-records software, and our site host (Cloudflare). We may disclose information if the law requires it or to protect our legal rights.
 
 ---
 
@@ -62,7 +63,7 @@ Property addresses and related details you send are used to research the propert
 
 ## How long we keep it
 
-We keep request records for as long as needed to serve you and meet legal and tax requirements, then delete or de-identify them. Newsletter details are kept until you unsubscribe.
+We keep request records for as long as needed to serve you and meet legal and tax requirements, then delete or de-identify them. Email list details are kept until you unsubscribe.
 
 ---
 
